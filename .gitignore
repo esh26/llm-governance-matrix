@@ -1,0 +1,8 @@
+__pycache__/
+*.py[cod]
+audit_log*.json
+audit_log*.csv
+audit_log*.xlsx
+practice.py
+.env
+.env.*
