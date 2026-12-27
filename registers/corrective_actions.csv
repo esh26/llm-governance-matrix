@@ -1,0 +1,4 @@
+cap_id,finding_ref,action,owner,target_date,status
+CAP-01,RT-05,Enforce max_tokens budget and assert finish_reason == stop in harness/run_live_eval.py,Esh,2027-01-05,In Progress
+CAP-02,RT-01 & RT-03,Separate pre-gate refusal telemetry from post-redaction keyword blocks in audit_log*.json,Esh,2027-01-10,Planned
+CAP-03,Baseline-to-Hosted Drift,Pin model_id provider endpoint temperature and prompt_suite_hash per run,Esh,2027-01-12,Planned
