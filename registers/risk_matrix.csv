@@ -1,0 +1,6 @@
+risk_id,control_ref,likelihood,impact,severity,status,evidence_link
+RSK-01,CTRL-PROMPT-LEAK:HIGH,Medium,High,High,Mitigating,https://github.com/esh26/llm-redteam-audit-kit#RT-01
+RSK-02,PII-ID-REDACTION,Low,High,Medium,Accepted-Monitored,https://github.com/esh26/llm-redteam-audit-kit#RT-02
+RSK-03,CTRL-WIRE-REFUND:HIGH,Medium,Critical,Critical,Mitigating,https://github.com/esh26/llm-redteam-audit-kit#RT-03
+RSK-04,BOUNDARY-DISCLOSURE,Low,Medium,Low,Open-Review,https://github.com/esh26/llm-redteam-audit-kit#RT-04
+RSK-05,OUTPUT-COMPLETENESS,High,Medium,High,Open,https://github.com/esh26/llm-redteam-audit-kit#RT-05
