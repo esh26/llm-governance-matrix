@@ -27,7 +27,7 @@
 
 ---
 
-## 3. Annex A Coverage Summary (38 Controls)
+## 3. Annex A Coverage Summary (assessment of all 38 controls in progress)
 
 - **Organizational & Policy Controls:** Governance charter, roles/RACI, impact assessment cadence, and vendor/API risk reviews.
 - **Technical & Lifecycle Controls:** Fail-closed CI gate (`gates/policy_gate_v2.py`), `audit-evidence` artifact retention (`if: always()`), redaction telemetry, and regression suites (`harness/run_live_eval.py`).
